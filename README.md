@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Do Huu Nhan</h1>
-<h3 align="center">🚀 Mobile Developer | AI Engineer | Backend Developer</h3>
+<h3 align="center">🎨 UI/UX Designer | Mobile App Designer | Technical Background</h3>
 
 <p align="center">
   <a href="https://github.com/professorNhan-2824">
@@ -9,37 +9,44 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍🎨 About Me
 
-- 📱 Kotlin Android Developer  
-- 🎨 Flutter Frontend Developer  
-- 🧠 Python Backend & Machine Learning  
-- 🤖 Passionate about AI & Intelligent Systems  
-- 🌍 Personal Website: https://profileofdohuunhan.ct.ws/
+- 🎨 UI/UX Designer passionate about creating clean & intuitive mobile interfaces  
+- 📱 Strong understanding of mobile UI implementation (Android & Flutter)  
+- 🧩 Experienced in designing scalable components & design systems  
+- 🌗 Focused on Dark/Light mode and consistent spacing systems  
+- 🔍 Interested in user-centered design & product thinking  
+
+🌍 Portfolio: https://your-figma-link-here  
+🌐 Personal Website: https://profileofdohuunhan.ct.ws/
 
 ---
 
-## 🛠 Tech Stack
+## 🎨 Design Skills
 
-### 📱 Mobile
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+- Wireframing & Low-fidelity design  
+- High-fidelity mockups  
+- Interactive prototyping  
+- User flow & Information architecture  
+- Design system & reusable components  
+- Dark / Light mode UI  
+- Mobile-first responsive layout  
 
-### 🖥 Backend
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql)
+---
 
-### 🤖 Machine Learning
+## 🛠 Tools
 
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow)
-![MobileNetV2](https://img.shields.io/badge/-MobileNetV2-00599C?style=flat)
-![YOLOv26](https://img.shields.io/badge/-YOLOv26-00FFFF?style=flat)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![FigJam](https://img.shields.io/badge/-FigJam-FF7262?style=flat&logo=figma&logoColor=white)
 
-- 🧠 Built image classification models using **MobileNetV2**
-- 🎯 Developed real-time object detection systems with **YOLOv26**
-- ⚙️ Trained & deployed models using **TensorFlow**
-- 📱 Integrated ML models into Android (Kotlin) & Flutter apps
+---
+
+## 📱 Technical Advantage
+
+- Able to translate UI designs into production-ready mobile apps  
+- Understand layout constraints & spacing systems  
+- Experience collaborating between design and development  
+- Ensure feasibility between design & implementation  
 
 ---
 
@@ -52,21 +59,12 @@
 
 ---
 
-## 🔥 Streak Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=professorNhan-2824&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Contact Me
 
 📞 +84 702 523 017  
 📧 dohuunhan321@gmail.com  
-🌐 https://profileofdohuunhan.ct.ws/  
-💻 https://github.com/professorNhan-2824
+💻 https://github.com/professorNhan-2824  
 
 ---
 
-⭐ *Building AI-powered applications & scalable backend systems.*
+⭐ *Designing intuitive mobile experiences with technical feasibility in mind.*
