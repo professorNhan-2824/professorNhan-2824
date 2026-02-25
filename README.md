@@ -17,7 +17,7 @@
 - 🌗 Focused on Dark/Light mode and consistent spacing systems  
 - 🔍 Interested in user-centered design & product thinking  
 
-🌍 Portfolio: https://your-figma-link-here  
+🌍 Portfolio: Update soon !
 🌐 Personal Website: https://profileofdohuunhan.ct.ws/
 
 ---
