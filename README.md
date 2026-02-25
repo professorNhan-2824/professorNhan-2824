@@ -31,17 +31,23 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql)
 
 ### 🤖 Machine Learning
+
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch)
-![Scikit-Learn](https://img.shields.io/badge/-ScikitLearn-F7931E?style=flat&logo=scikitlearn)
+![MobileNetV2](https://img.shields.io/badge/-MobileNetV2-00599C?style=flat)
+![YOLOv26](https://img.shields.io/badge/-YOLOv26-00FFFF?style=flat)
+
+- 🧠 Built image classification models using **MobileNetV2**
+- 🎯 Developed real-time object detection systems with **YOLOv26**
+- ⚙️ Trained & deployed models using **TensorFlow**
+- 📱 Integrated ML models into Android (Kotlin) & Flutter apps
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=professorNhan-2824&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=professorNhan-2824&layout=compact&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=professorNhan-2824&show_icons=true&theme=radical" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=professorNhan-2824&layout=compact&theme=radical" />
 </p>
 
 ---
