@@ -13,7 +13,7 @@
 - 🎨 Flutter Frontend Developer
 - 🐍 Python Backend Developer
 - 🤖 Passionate about Machine Learning & Computer Vision
-- 🌍 Portfolio: https://profileofdohuunhan.ct.ws/
+- 🌍 Portfolio: https://dohuunhanmobieapp.free.nf/
 
 ---
 
@@ -59,7 +59,7 @@
 
 📞 +84 702 523 017  
 📧 dohuunhan321@gmail.com  
-🌐 https://profileofdohuunhan.ct.ws/  
+🌐 https://dohuunhanmobieapp.free.nf/ 
 💻 https://github.com/professorNhan-2824  
 
 ---
